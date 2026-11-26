@@ -44,6 +44,7 @@ export const SITE_CONFIG: NoteHostSiteConfig = {
     bitan: "214db40e66ea80cb91acd7aac2eeacb4",
     boss: "37cdb40e66ea8046af51f90f46cbb1f1",
     goalpara: "37cdb40e66ea80e28abeebfff4763e82",
+    kabisa: "424db40e66ea80c0a181d392f412d235",
     // individual teams
   },
 
