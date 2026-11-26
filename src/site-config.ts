@@ -45,6 +45,7 @@ export const SITE_CONFIG: NoteHostSiteConfig = {
     boss: "37cdb40e66ea8046af51f90f46cbb1f1",
     goalpara: "37cdb40e66ea80e28abeebfff4763e82",
     kabisa: "424db40e66ea80c0a181d392f412d235",
+    livescore: "424db40e66ea80b7b8c1c13f2d92355b",
     // individual teams
   },
 
